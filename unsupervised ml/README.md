@@ -1,8 +1,8 @@
-# Unsupervised Learning Assignment
+# Unsupervised Learning
 
 Five scikit-learn datasets and five algorithms. Each dataset is clustered with two algorithms, and each algorithm is used twice.
 
-The model does not see the class labels. Its prediction is the cluster assigned to each sample. Labels are used afterwards to score that partition (adjusted Rand index, normalised mutual information, and accuracy after matching clusters to classes).
+Each notebook follows the clustering sample: scale the measurements, fit the model, plot the true groups beside the clusters, print a classification report, relabel the clusters so the ids line up with the classes, then print the report again and the confusion matrix.
 
 | # | Dataset | Algorithm 1 | Algorithm 2 |
 |---|---|---|---|
@@ -11,8 +11,6 @@ The model does not see the class labels. Its prediction is the cluster assigned 
 | 03 | Breast Cancer (`load_breast_cancer`) | K-Means | Spectral clustering |
 | 04 | Digits (`load_digits`) | Gaussian mixture | Agglomerative clustering |
 | 05 | Two moons (`make_moons`) | DBSCAN | Agglomerative clustering |
-
-Datasets 01–04 are measured datasets shipped with scikit-learn. Dataset 05 is generated with `make_moons`, because the two groups are crescents and that shape is what the comparison is about.
 
 ## Setup
 
